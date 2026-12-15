@@ -1,18 +1,65 @@
-# 💫 About Me:
-# Hi, I'm Ibrahim 👋<br><br>🚀 Building real-world AI/ML systems with a focus on deployment, APIs & automation<br><br>---<br><br>## 👨‍💻 About Me<br><br>🔭 Currently:<br><br>* AI/ML Intern working on practical industry-level workflows<br>* Building ML pipelines & experimenting with real datasets<br>* Transitioning from notebooks → production-ready systems<br><br>⚙️ What I Do:<br><br>* Develop Machine Learning models (classification, prediction)<br>* Build end-to-end ML pipelines<br>* Work with real-world datasets (health, finance, customer churn)<br>* Exploring API integration for ML models<br><br>📂 Highlighted Work:<br><br>* Customer Churn Prediction Pipeline<br>* Heart Disease Prediction Model<br>* House Price Prediction (Regression)<br>* Stock Price Analysis<br>* RAG-based Chatbot (LLM + Retrieval)<br><br>🌱 Currently Learning:<br><br>* Model deployment (FastAPI / Flask)<br>* Converting notebooks into production systems<br>* Writing clean, scalable ML code<br><br>🤝 Open to Collaborate:<br><br>* AI/ML projects<br>* Backend APIs for ML systems<br>* Real-world problem solving using data<br><br>💬 Ask Me About:<br><br>* ML project building from scratch<br>* Dataset handling & model training<br>* Combining AI with automation<br><br>⚡ Fun Fact:<br>I focus on turning ML models into usable systems — not just training them in notebooks.<br>
+# Hi, I'm Ibrahim 👋
 
-
-## 🌐 Socials:
-[![LinkedIn]https://www.linkedin.com/public-profile/settings/?trk=d_flagship3_profile_self_view_public_profile&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3B4wKAb7PWSp2dk1PXSm3MgA%3D%3D) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Ibrahim-2620&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Ibrahim-2620&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Ibrahim-2620&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+🚀 Gen AI / ML engineer building RAG systems and moving toward agentic AI (LangChain, LangGraph), with a focus on deployment, APIs & automation.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Ibrahim-2620&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 👨‍💻 About Me
+
+🔭 **Background**
+
+* Former AI/ML Intern at Digifloat LLC, Islamabad
+* Built ML pipelines and a RAG chatbot; QA tested LLM-based tools
+* Moving from notebooks → production-ready systems
+
+⚙️ **What I Do**
+
+* Machine Learning models (classification, regression, prediction)
+* End-to-end ML pipelines on real-world datasets (health, finance, churn)
+* RAG systems (LLM + retrieval); studied Self-RAG, CRAG and Graph RAG
+* Exploring API integration for ML models
+
+📂 **Highlighted Work**
+
+* [RAG Chatbot](https://github.com/Ibrahim-2620/rag-chatbot) – LLM + retrieval
+* [ML Internship Tasks](https://github.com/Ibrahim-2620/ai-ml-internship-tasks) – heart disease, house price, stock price
+* [Insurance Charges Prediction](https://github.com/Ibrahim-2620/Machine-Learning-projects) – preprocessing & feature selection
+
+🌱 **Currently Learning**
+
+* LangChain → LangGraph → AI agents
+* Model deployment with FastAPI
+
+🤝 **Open to Collaborate**
+
+* AI/ML and automation projects
+* Backend APIs for ML systems
+
+⚡ **Fun Fact:** I focus on turning ML models into usable systems, not just training them in notebooks.
+
+---
+
+## 🌐 Socials
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ibrahim-khan-139a30313/)
+
+---
+
+## 💻 Tech Stack
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 📊 GitHub Stats
+
+![Ibrahim's GitHub stats](https://github-readme-stats-fast.vercel.app/api?username=Ibrahim-2620&show_icons=true&theme=dark)
+![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Ibrahim-2620&theme=dark&layout=compact)
